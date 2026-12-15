@@ -7,7 +7,7 @@ export const siteConfig = {
   contact: {
     phone: "+972-53-2328683",
     phoneDisplay: "053-232-8683",
-    email: "eliyaeidelman@gmail.com",
+    email: "office@eidelmanarch.com",
     address: "ישראל",
     addressEn: "Israel",
     whatsapp: "972532328683",
@@ -38,7 +38,7 @@ export const siteConfig = {
   accessibility: {
     coordinatorName: "רכז הנגישות",
     coordinatorPhone: "+972-53-2328683",
-    coordinatorEmail: "eliyaeidelman@gmail.com",
+    coordinatorEmail: "office@eidelmanarch.com",
     lastUpdated: "2026-05-03",
   },
 
